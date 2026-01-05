@@ -1,0 +1,233 @@
+/* =========================
+   ROOT / GLOBAL
+========================= */
+
+.user-details-container {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: #f6f7f9;
+    color: #111111;
+}
+
+/* =========================
+   UPPER CONTENT
+========================= */
+
+.user-details-container .upper-content {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    padding: 32px 40px;
+    background: rgba(246, 247, 249, 0.5);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.user-details-container .username {
+    font-size: 1rem;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+}
+
+/* =========================
+   LOWER CONTENT
+========================= */
+
+.lower-content {
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 36px;
+}
+
+.middle-content {
+    padding: 20px 40px;
+    display: flex;
+    gap: 10px;
+}
+
+.history-carrousel {
+    overflow-x: scroll;
+    scrollbar-width: thin;
+    scrollbar-color: #0000001c transparent;
+}
+
+.middle-content .inner-content {
+    flex: 1;
+    border-radius: 18px;
+    background: #fff;
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    padding: 30px;
+}
+
+.middle-content h5 {
+    opacity: 0.6;
+}
+
+.middle-content .inner-lower-content>span {
+    display: block;
+    text-align: right;
+    margin: 0 10px 10px;
+}
+
+/* =========================
+   QUIZ ATTEMPT CARD
+========================= */
+
+.quiz-attempt {
+    padding: 28px;
+    border-radius: 18px;
+    background: #ffffff;
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    display: flex;
+    gap: 22px;
+}
+
+/* =========================
+   QUIZ META
+========================= */
+
+.progress-bar {
+    position: relative;
+    height: 10px;
+    width: 100%;
+    border-radius: 99px;
+    background: #ddd;
+    display: flex;
+    overflow: hidden;
+}
+
+.ratio-correct,
+.ratio-wrong {
+    position: relative;
+    height: 10px;
+}
+
+.ratio-correct {
+    background: #5cff8d;
+}
+
+.ratio-wrong {
+    background: #fc4b37;
+}
+
+.quiz-meta {
+    display: flex;
+    flex-wrap: wrap;
+    width: max-content;
+    gap: 32px;
+    font-size: 0.85rem;
+    opacity: 0.85;
+}
+
+.quiz-meta p {
+    margin: 0;
+}
+
+.quiz-meta strong {
+    font-weight: 500;
+    opacity: 0.9;
+}
+
+.questions-details-container {
+    padding: 28px;
+    border-radius: 18px;
+    background: #ffffff;
+    border: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+/* =========================
+   QUESTIONS LIST
+========================= */
+
+.questions-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+/* =========================
+   QUESTION ITEM
+========================= */
+
+.question-item {
+    padding: 16px 18px;
+    border-radius: 12px;
+    background: rgba(0, 0, 0, 0.03);
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    border-left: 4px solid transparent;
+}
+
+/* Correct / Wrong state */
+
+.question-item.correct {
+    border-left-color: #1fa971;
+    background: rgba(31, 169, 113, 0.06);
+}
+
+.question-item.wrong {
+    border-left-color: #e54848;
+    background: rgba(229, 72, 72, 0.06);
+}
+
+/* =========================
+   QUESTION CONTENT
+========================= */
+
+.question-text {
+    font-size: 0.95rem;
+    font-weight: 500;
+}
+
+.question-answer {
+    font-size: 0.8rem;
+    opacity: 0.65;
+}
+
+.question-answer span {
+    opacity: 0.85;
+    font-weight: 500;
+}
+
+/* =========================
+   QUESTION RESULT
+========================= */
+
+.question-result {
+    font-size: 0.75rem;
+    font-weight: 500;
+    opacity: 0.8;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 900px) {
+    .upper-content {
+        padding: 24px;
+    }
+
+    .lower-content {
+        padding: 24px;
+    }
+
+    .quiz-attempt {
+        padding: 22px;
+    }
+}
+
+@media (max-width: 600px) {
+    .username {
+        font-size: 2rem;
+    }
+
+    .quiz-meta {
+        gap: 18px;
+        font-size: 0.8rem;
+    }
+}

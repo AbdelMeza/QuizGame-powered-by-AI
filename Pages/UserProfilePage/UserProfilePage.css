@@ -1,0 +1,150 @@
+/* =========================
+   ROOT
+========================= */
+
+.profile-page {
+    width: 100%;
+    min-height: 100vh;
+    padding: 40px;
+    box-sizing: border-box;
+    background: #f6f7f9;
+    color: #111;
+    font-family: "Inter", sans-serif;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+.profile-page h1 {
+    margin-bottom: 30px;
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+/* =========================
+   OVERVIEW (HISTORY)
+========================= */
+
+.history-container {
+    gap: 16px;
+    padding-bottom: 30px;
+    width: 100%;
+    display: flex;
+    overflow-x: scroll;
+    scrollbar-width: none;
+}
+
+.quiz-small-details {
+    min-width: 200px;
+    padding: 24px;
+    border-radius: 18px;
+    background: #ffffff;
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.quiz-small-details p {
+    margin: 6px 0;
+    font-size: 0.85rem;
+    opacity: 0.75;
+}
+
+/* =========================
+   MAIN SECTION (DETAILS)
+========================= */
+
+.history-details {
+    background: #ffffff;
+    border-radius: 18px;
+    padding: 30px;
+    border: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+/* =========================
+   EMPTY STATE
+========================= */
+
+.history-details code {
+    display: block;
+    text-align: center;
+    font-size: 0.85rem;
+    opacity: 0.6;
+}
+
+/* =========================
+   SESSION DETAILS
+========================= */
+
+.session-details h2 {
+    margin-bottom: 20px;
+    font-size: 1.05rem;
+    font-weight: 600;
+}
+
+/* =========================
+   QUESTIONS LIST (DASHBOARD STYLE)
+========================= */
+
+.session-details li {
+    list-style: none;
+    padding: 20px 16px;
+    margin-bottom: 10px;
+    border-radius: 13px;
+    background: rgba(0, 0, 0, 0.03);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 0.85rem;
+}
+
+.session-details li.correct {
+    border-left: 5px solid #1fa971;
+    background: rgba(31, 169, 113, 0.06);
+}
+
+.session-details li.wrong {
+    border-left: 5px solid #e54848;    
+    background: rgba(229, 72, 72, 0.06);
+
+}
+
+/* =========================
+   BUTTON (DASHBOARD STYLE)
+========================= */
+
+.session-details:has(.wrong) button{
+    display: block;
+}
+
+.session-details button {
+    display: none;
+    margin-top: 24px;
+    padding: 12px 18px;
+    border-radius: 12px;
+    background: #111;
+    color: #fff;
+    font-size: 0.8rem;
+    font-weight: 500;
+    border: none;
+    cursor: pointer;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 900px) {
+    .profile-page {
+        padding: 24px;
+    }
+
+    .history-container {
+        flex-direction: column;
+    }
+
+    .history-details {
+        padding: 24px;
+    }
+}
